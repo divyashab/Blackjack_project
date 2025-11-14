@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blackjack Deluxe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-box">
+
+        <h1 class="title">♠ BLACKJACK DELUXE ♣</h1>
+
+        <p id="message" class="msg">Click "Start Game" to begin!</p>
+
+        <div class="display">
+            <p class="label">Cards:</p>
+            <div id="cards-el" class="cards"></div>
+
+            <p class="label">Sum:</p>
+            <p id="sum-el" class="sum">0</p>
+        </div>
+
+        <div class="btn-area">
+            <button onclick="startGame()" class="btn start">Start Game</button>
+            <button onclick="newCard()" class="btn draw">Draw Card</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
